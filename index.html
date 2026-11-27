@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b1424">
+  <meta name="description" content="Student portfolio of Siva Tharun Golla, Computer Science student at Sai University.">
+  <title>Siva Tharun Golla | Computer Science Student</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header" id="top">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Siva Tharun Golla, home"><span class="brand-mark">ST</span><span class="brand-copy"><strong>Siva Tharun Golla</strong><small>Computer Science Student</small></span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open navigation menu"><span></span><span></span></button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#skills">Skills</a></li><li><a href="#education">Education</a></li><li><a href="#projects">Projects</a></li><li><a class="nav-contact" href="#contact">Contact <span aria-hidden="true">↗</span></a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section-shell" id="home">
+      <div class="hero-grid container">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot"></span> SECOND YEAR · SAI UNIVERSITY</p>
+          <h1>Curious by nature.<br><span>Building with code.</span></h1>
+          <p class="hero-intro">Hello, I'm <strong>Siva Tharun Golla</strong>, a Computer Science student at Sai University. I am interested in programming, web development, and problem-solving.</p>
+          <div class="hero-actions"><a class="button button-primary" href="#projects">View My Projects <span aria-hidden="true">↗</span></a><a class="button button-secondary" href="#contact">Contact Me</a></div>
+          <div class="hero-note"><span class="note-line"></span><span>Currently exploring <strong>Data Structures &amp; Algorithms</strong></span></div>
+        </div>
+        <div class="hero-visual">
+          <div class="visual-orbit orbit-one"></div><div class="visual-orbit orbit-two"></div>
+          <figure class="profile-card"><img src="images/profile-placeholder.svg" alt="Illustrated initials ST profile placeholder for Siva Tharun Golla"><figcaption><span class="profile-label">COMPUTER SCIENCE</span><span class="profile-name">Siva Tharun Golla</span><span class="profile-university">Sai University · India</span></figcaption><span class="profile-corner" aria-hidden="true">↗</span></figure>
+          <span class="float-chip chip-code">&lt; curious /&gt;</span><span class="float-chip chip-dsa">DSA <span aria-hidden="true">✳</span></span>
+          <div class="hero-index"><span>01</span><span class="index-rule"></span><span>PORTFOLIO</span></div>
+        </div>
+      </div>
+      <a class="scroll-cue" href="#about"><span class="scroll-icon" aria-hidden="true">↓</span> SCROLL TO EXPLORE</a>
+    </section>
+
+    <section class="section section-about" id="about">
+      <div class="container two-column">
+        <div class="section-heading"><p class="eyebrow">01 / A LITTLE ABOUT ME</p><h2>Learning today.<br><span>Creating tomorrow.</span></h2></div>
+        <div class="about-copy"><p class="lead">I’m a second-year B.Tech Computer Science student at Sai University, School of Computing and Data Science.</p><p>I enjoy learning how software works, turning ideas into useful web experiences, and building a stronger foundation in programming. I’m especially interested in Data Structures and Algorithms, and I keep learning through practice and small projects.</p><ul class="about-facts"><li><span>01</span> Based in Nellore, Andhra Pradesh</li><li><span>02</span> Interested in programming, DSA &amp; web development</li></ul><p class="learning-label">My learning interests</p><ol class="learning-list"><li>Programming</li><li>Data Structures and Algorithms</li><li>Web development</li></ol></div>
+      </div>
+    </section>
+
+    <section class="section section-skills" id="skills">
+      <div class="container"><div class="section-heading heading-row"><div><p class="eyebrow">02 / TOOLKIT</p><h2>Skills I’m <span>building.</span></h2></div><p class="section-aside">A growing set of tools and concepts<br>that I use to learn and create.</p></div>
+        <ul class="skills-grid">
+          <li class="skill-card"><span class="skill-number">01</span><span class="skill-icon">C</span><span class="skill-name">C Programming</span><span class="skill-arrow">↗</span></li>
+          <li class="skill-card"><span class="skill-number">02</span><span class="skill-icon icon-python">Py</span><span class="skill-name">Python</span><span class="skill-arrow">↗</span></li>
+          <li class="skill-card"><span class="skill-number">03</span><span class="skill-icon icon-html">&lt;/&gt;</span><span class="skill-name">HTML</span><span class="skill-arrow">↗</span></li>
+          <li class="skill-card"><span class="skill-number">04</span><span class="skill-icon icon-css">#</span><span class="skill-name">CSS</span><span class="skill-arrow">↗</span></li>
+          <li class="skill-card"><span class="skill-number">05</span><span class="skill-icon icon-js">JS</span><span class="skill-name">JavaScript</span><span class="skill-arrow">↗</span></li>
+          <li class="skill-card"><span class="skill-number">06</span><span class="skill-icon icon-sql">⌘</span><span class="skill-name">SQL</span><span class="skill-arrow">↗</span></li>
+          <li class="skill-card skill-wide"><span class="skill-number">07</span><span class="skill-icon icon-dsa">{ }</span><span class="skill-name">Data Structures &amp; Algorithms</span><span class="skill-arrow">↗</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section-education" id="education">
+      <div class="container education-layout"><div class="section-heading"><p class="eyebrow">03 / THE JOURNEY</p><h2>My <span>education.</span></h2><p class="heading-description">The places where my learning journey has taken shape.</p></div>
+        <div class="education-content"><table class="education-table"><caption class="visually-hidden">Academic details</caption><thead><tr><th scope="col">Qualification</th><th scope="col">Institution</th><th scope="col">Location / Details</th></tr></thead><tbody>
+          <tr><td><span class="table-index">01</span><strong>B.Tech – Computer Science</strong></td><td>Sai University</td><td>School of Computing and Data Science<br><span class="muted">Second Year</span></td></tr>
+          <tr><td><span class="table-index">02</span><strong>Intermediate</strong></td><td>Narayan Junior College</td><td>Brahmadevam, Nellore,<br>Andhra Pradesh</td></tr>
+          <tr><td><span class="table-index">03</span><strong>School</strong></td><td>Sri Trikoteswara</td><td>School education</td></tr>
+        </tbody></table><p class="education-note"><span aria-hidden="true">✳</span> Every step is part of the process.</p></div>
+      </div>
+    </section>
+
+    <section class="section section-projects" id="projects">
+      <div class="container"><div class="section-heading heading-row"><div><p class="eyebrow">04 / SELECTED WORK</p><h2>Learning through <span>projects.</span></h2></div><p class="section-aside">Academic work and ideas<br>that help me put concepts to use.</p></div>
+        <div class="project-grid">
+          <article class="project-card project-featured"><div class="project-top"><span class="project-index">PROJECT 01</span><span class="project-symbol" aria-hidden="true">⌕</span></div><div class="project-art lost-art" aria-hidden="true"><span class="art-tag tag-one">FOUND</span><span class="art-tag tag-two">KEYS · LIBRARY</span><span class="art-cross">+</span><span class="art-ring"></span></div><div class="project-body"><div><p class="project-type">WEB APPLICATION · CONCEPT</p><h3>Campus Lost and Found Portal</h3></div><p class="project-description">A web-based application that helps students report lost and found items on campus, search for items, and submit claims.</p><ul class="tech-list"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul><span class="project-footnote">Student project concept</span></div></article>
+          <article class="project-card"><div class="project-top"><span class="project-index">PROJECT 02</span><span class="project-symbol" aria-hidden="true">⌘</span></div><div class="project-art dsa-art" aria-hidden="true"><div class="node node-a">A</div><div class="node node-b">B</div><div class="node node-c">C</div><span class="node-line line-a"></span><span class="node-line line-b"></span><span class="node-line line-c"></span><span class="code-mark">{ algorithm }</span></div><div class="project-body"><div><p class="project-type">ACADEMIC LEARNING</p><h3>DSA Practice and Problem Solving</h3></div><p class="project-description">An academic learning activity focused on practising programming concepts and solving problems using Data Structures and Algorithms.</p><ul class="tech-list"><li>Programming</li><li>Data Structures</li><li>Algorithms</li></ul><span class="project-footnote">Ongoing learning activity</span></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-contact" id="contact">
+      <div class="container contact-layout"><div class="contact-copy"><p class="eyebrow">05 / SAY HELLO</p><h2>Have a question<br>or an idea? <span>Let’s talk.</span></h2><p>I’m always glad to connect about learning, projects, or technology.</p><a class="email-link" href="mailto:sivatharunyadav@gmail.com">sivatharunyadav@gmail.com <span aria-hidden="true">↗</span></a><div class="contact-decoration" aria-hidden="true">ST<span>·</span></div></div>
+        <div class="form-panel"><div class="form-heading"><span>CONTACT FORM</span><span class="form-status"><i></i> AVAILABLE TO CONNECT</span></div><form id="contact-form">
+          <div class="form-row"><div class="field"><label for="name">Name</label><input id="name" name="name" type="text" autocomplete="name" placeholder="Your name" required minlength="2"></div><div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required></div></div>
+          <div class="field"><label for="subject">Subject</label><input id="subject" name="subject" type="text" placeholder="What would you like to discuss?" required minlength="2"></div>
+          <div class="field"><label for="message">Message</label><textarea id="message" name="message" rows="4" placeholder="Write your message..." required minlength="10"></textarea></div>
+          <p class="form-disclaimer">This form is a front-end demonstration. It does not send messages to a server.</p>
+          <button class="button button-primary submit-button" type="submit">Show demo confirmation <span aria-hidden="true">↗</span></button><p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
+        </form></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-main"><a class="footer-brand" href="#home"><span class="brand-mark">ST</span><span><strong>Siva Tharun Golla</strong><small>Computer Science Student</small></span></a><p>Learning, one idea at a time.</p><a class="footer-email" href="mailto:sivatharunyadav@gmail.com">Say hello <span aria-hidden="true">↗</span></a></div><div class="container footer-bottom"><span>© 2026 Siva Tharun Golla. All Rights Reserved.</span><nav aria-label="Footer navigation"><a href="#about">About</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav><a href="#top" class="back-top">Back to top ↑</a></div></footer>
+</body>
+</html>
